@@ -1,0 +1,39 @@
+(a) p = 65521 : Coxeter relations, End = F_p, Hom = 0 verified for all 15 modules; sum dim^2 = 5040
+(a) p = 65519 : Coxeter relations, End = F_p, Hom = 0 verified for all 15 modules; sum dim^2 = 5040
+rows loaded, total entries 56088608
+(b) mirror-symmetry and stabiliser-invariance check: entries 56088608 mismatches 0 time 835s
+(c) p 65521 lambda (3, 1, 1, 1, 1) dim 15 block (154, 154) rank sage 4 rank plain 4 time 205s
+(c) p 65521 lambda (2, 2, 2, 1) dim 14 block (584, 584) rank sage 25 rank plain 25 time 219s
+(c) p 65521 lambda (7,) dim 1 block (4570, 4570) rank sage 292 rank plain 292 time 226s
+(c) p 65521 lambda (2, 1, 1, 1, 1, 1) dim 6 block (0, 0) rank sage 0 rank plain 0 time 85s
+(c) p 65521 lambda (1, 1, 1, 1, 1, 1, 1) dim 1 block (0, 0) rank sage 0 rank plain 0 time 80s
+(c) p 65521 lambda (4, 1, 1, 1) dim 20 block (1839, 1839) rank sage 71 rank plain 71 time 380s
+(c) p 65521 lambda (2, 2, 1, 1, 1) dim 14 block (115, 115) rank sage 2 rank plain 2 time 183s
+(c) p 65521 lambda (5, 1, 1) dim 15 block (6781, 6781) rank sage 331 rank plain 331 time 423s
+(c) p 65521 lambda (3, 2, 2) dim 21 block (2957, 2957) rank sage 146 rank plain 146 time 443s
+(c) p 65521 lambda (3, 3, 1) dim 21 block (4211, 4211) rank sage 203 rank plain 203 time 477s
+(c) p 65521 lambda (4, 3) dim 14 block (7807, 7807) rank sage 438 rank plain 438 time 493s
+(c) p 65521 lambda (6, 1) dim 6 block (9614, 9614) rank sage 551 rank plain 551 time 497s
+(c) p 65521 lambda (5, 2) dim 14 block (11486, 11486) rank sage 647 rank plain 647 time 801s
+(c) p 65521 lambda (3, 2, 1, 1) dim 35 block (2199, 2199) rank sage 86 rank plain 86 time 1108s
+(c) p 65521 lambda (4, 2, 1) dim 35 block (9305, 9305) rank sage 468 rank plain 468 time 1569s
+(c) p = 65521 : sum dim*mult = 1036115  TOTAL RANK LOWER BOUND = 52330
+(c) p 65519 lambda (3, 1, 1, 1, 1) dim 15 block (154, 154) rank sage 4 rank plain 4 time 209s
+(c) p 65519 lambda (2, 2, 2, 1) dim 14 block (584, 584) rank sage 25 rank plain 25 time 220s
+(c) p 65519 lambda (7,) dim 1 block (4570, 4570) rank sage 292 rank plain 292 time 226s
+(c) p 65519 lambda (2, 1, 1, 1, 1, 1) dim 6 block (0, 0) rank sage 0 rank plain 0 time 84s
+(c) p 65519 lambda (1, 1, 1, 1, 1, 1, 1) dim 1 block (0, 0) rank sage 0 rank plain 0 time 79s
+(c) p 65519 lambda (4, 1, 1, 1) dim 20 block (1839, 1839) rank sage 71 rank plain 71 time 382s
+(c) p 65519 lambda (2, 2, 1, 1, 1) dim 14 block (115, 115) rank sage 2 rank plain 2 time 183s
+(c) p 65519 lambda (5, 1, 1) dim 15 block (6781, 6781) rank sage 331 rank plain 331 time 413s
+(c) p 65519 lambda (3, 2, 2) dim 21 block (2957, 2957) rank sage 146 rank plain 146 time 446s
+(c) p 65519 lambda (4, 3) dim 14 block (7807, 7807) rank sage 438 rank plain 438 time 471s
+(c) p 65519 lambda (3, 3, 1) dim 21 block (4211, 4211) rank sage 203 rank plain 203 time 476s
+(c) p 65519 lambda (6, 1) dim 6 block (9614, 9614) rank sage 551 rank plain 551 time 484s
+(c) p 65519 lambda (5, 2) dim 14 block (11486, 11486) rank sage 647 rank plain 647 time 791s
+(c) p 65519 lambda (3, 2, 1, 1) dim 35 block (2199, 2199) rank sage 86 rank plain 86 time 1090s
+(c) p 65519 lambda (4, 2, 1) dim 35 block (9305, 9305) rank sage 468 rank plain 468 time 1568s
+(c) p = 65519 : sum dim*mult = 1036115  TOTAL RANK LOWER BOUND = 52330
+pairing ranks agree for both primes; written to pair_ranks.pkl
+CERTIFIED LOWER BOUND 52330 primes 65521 65519 generators 1036115
+DONE

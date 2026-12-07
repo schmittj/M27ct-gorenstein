@@ -1,0 +1,22 @@
+orbits 4570 generators 1036115
+rows done 250 elapsed 22s
+rows done 500 elapsed 45s
+rows done 750 elapsed 55s
+rows done 1000 elapsed 65s
+rows done 1250 elapsed 78s
+rows done 1500 elapsed 93s
+rows done 1750 elapsed 105s
+rows done 2000 elapsed 126s
+rows done 2250 elapsed 152s
+rows done 2500 elapsed 162s
+rows done 2750 elapsed 171s
+rows done 3000 elapsed 181s
+rows done 3250 elapsed 193s
+rows done 3500 elapsed 204s
+rows done 3750 elapsed 222s
+rows done 4000 elapsed 237s
+rows done 4250 elapsed 247s
+rows done 4500 elapsed 262s
+ALL ROWS DONE 446s
+symmetry check on representatives passed, 1078637 entries
+DONE

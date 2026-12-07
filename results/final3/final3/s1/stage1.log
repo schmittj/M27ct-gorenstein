@@ -1,0 +1,35 @@
+generators 1036115 time 51s
+orbits 4570 time 196s
+orbit sizes [(1, 52), (7, 213), (21, 306), (35, 355), (42, 288), (70, 34), (105, 905), (140, 449), (210, 693), (315, 60), (420, 774), (630, 295), (840, 38), (1260, 108)]
+orbits by number of edges [(0, 20), (1, 542), (2, 1852), (3, 1708), (4, 448)]
+edges 0 row nnz 118186 time 28.0s
+edges 0 row nnz 62612 time 18.2s
+edges 0 row nnz 468681 time 43.2s
+edges 0 row nnz 386749 time 38.6s
+edges 0 row nnz 303000 time 36.4s
+edges 0 row nnz 152899 time 27.2s
+edges 1 row nnz 21997 time 1.8s
+edges 1 row nnz 16531 time 2.6s
+edges 1 row nnz 13469 time 3.9s
+edges 1 row nnz 26602 time 11.0s
+edges 1 row nnz 1734 time 1.0s
+edges 1 row nnz 26807 time 6.4s
+edges 2 row nnz 2943 time 0.7s
+edges 2 row nnz 1225 time 0.3s
+edges 2 row nnz 636 time 0.1s
+edges 2 row nnz 14576 time 3.5s
+edges 2 row nnz 4457 time 1.9s
+edges 2 row nnz 1912 time 0.8s
+edges 3 row nnz 936 time 0.4s
+edges 3 row nnz 2871 time 0.8s
+edges 3 row nnz 1072 time 0.4s
+edges 3 row nnz 1472 time 0.4s
+edges 3 row nnz 2919 time 1.2s
+edges 3 row nnz 1168 time 0.5s
+edges 4 row nnz 7659 time 2.2s
+edges 4 row nnz 5208 time 1.4s
+edges 4 row nnz 936 time 0.1s
+edges 4 row nnz 544 time 0.1s
+edges 4 row nnz 424 time 0.1s
+edges 4 row nnz 4457 time 1.7s
+DONE

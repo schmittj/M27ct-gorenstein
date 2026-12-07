@@ -1,0 +1,4 @@
+generators 1036115 pairing rows 4570 relations 46517
+p = 65521 : products with a nonempty common support 21596770 ; nonzero mod p: 0 time 104s
+p = 65519 : products with a nonempty common support 21596770 ; nonzero mod p: 0 time 104s
+ALL RELATIONS ORTHOGONAL TO ALL PAIRING ROWS

@@ -1,0 +1,19 @@
+lambda (1, 1, 1, 1, 1, 1, 1) dim 1 mult 0 relation rank 0 target 0 OK relations used 0 time 44s
+lambda (2, 1, 1, 1, 1, 1) dim 6 mult 0 relation rank 0 target 0 OK relations used 0 time 49s
+lambda (2, 2, 1, 1, 1) dim 14 mult 115 relation rank 113 target 113 OK relations used 46517 time 154s
+lambda (3, 1, 1, 1, 1) dim 15 mult 154 relation rank 150 target 150 OK relations used 46517 time 162s
+lambda (2, 2, 2, 1) dim 14 mult 584 relation rank 559 target 559 OK relations used 46517 time 173s
+lambda (4, 1, 1, 1) dim 20 mult 1839 relation rank 1768 target 1768 OK relations used 46517 time 362s
+lambda (3, 2, 2) dim 21 mult 2957 relation rank 2811 target 2811 OK relations used 46517 time 641s
+lambda (3, 2, 1, 1) dim 35 mult 2199 relation rank 2113 target 2113 OK relations used 46517 time 807s
+lambda (3, 3, 1) dim 21 mult 4211 relation rank 4008 target 4008 OK relations used 46517 time 1185s
+lambda (7,) dim 1 mult 4570 relation rank 4278 target 4278 OK relations used 46517 time 1342s
+lambda (5, 1, 1) dim 15 mult 6781 relation rank 6450 target 6450 OK relations used 46517 time 3778s
+lambda (4, 3) dim 14 mult 7807 relation rank 7369 target 7369 OK relations used 46517 time 5376s
+lambda (4, 2, 1) dim 35 mult 9305 relation rank 8837 target 8837 OK relations used 46517 time 9259s
+lambda (6, 1) dim 6 mult 9614 relation rank 9063 target 9063 OK relations used 46517 time 9459s
+lambda (5, 2) dim 14 mult 11486 relation rank 10839 target 10839 OK relations used 46517 time 15078s
+UPPER BOUND for dim R^4 = sum dim*(mult - relation rank) = 52330 ; all targets met: True
+generators 1036115 ; weighted relation rank 983785 ; UPPER BOUND = generators - weighted relation rank = 52330
+CERTIFIED UPPER BOUND 52330 prime 65519 generators 1036115
+DONE

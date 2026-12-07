@@ -1,0 +1,48 @@
+admcycles DR modules loaded from /scratch/userdata/schmittj/g27/admcycles-master/admcycles/DR
+orbit representatives of low degree generators {1: 12, 2: 116, 3: 826}
+vertex types [(0, 4, 1), (0, 5, 1), (0, 5, 2), (0, 6, 1), (0, 6, 2), (0, 6, 3), (0, 7, 1), (0, 7, 2), (0, 7, 3), (0, 8, 1), (0, 8, 2), (0, 8, 3), (0, 9, 2), (1, 2, 1), (1, 3, 1), (1, 3, 2), (1, 4, 1), (1, 4, 2), (1, 4, 3), (1, 5, 1), (1, 5, 2), (1, 5, 3), (1, 6, 1), (1, 6, 2), (1, 6, 3), (1, 7, 2), (1, 7, 3), (1, 8, 3), (2, 1, 1), (2, 1, 2), (2, 2, 1), (2, 2, 2), (2, 2, 3), (2, 3, 1), (2, 3, 2), (2, 3, 3), (2, 4, 1), (2, 4, 2), (2, 4, 3), (2, 5, 2), (2, 5, 3), (2, 6, 3)]
+type (2, 1, 1) relations 1 max support 3 time 0s
+type (1, 2, 1) relations 3 max support 4 time 0s
+type (2, 2, 1) relations 1 max support 6 time 0s
+type (1, 3, 1) relations 4 max support 8 time 0s
+type (2, 3, 1) relations 1 max support 12 time 0s
+type (0, 4, 1) relations 12 max support 8 time 0s
+type (1, 4, 1) relations 5 max support 16 time 0s
+type (2, 4, 1) relations 1 max support 24 time 0s
+type (0, 5, 1) relations 17 max support 16 time 0s
+type (1, 5, 1) relations 6 max support 32 time 0s
+type (0, 6, 1) relations 23 max support 32 time 0s
+type (1, 6, 1) relations 7 max support 64 time 0s
+type (0, 7, 1) relations 30 max support 64 time 0s
+type (0, 8, 1) relations 38 max support 128 time 0s
+type (2, 1, 2) relations 6 max support 8 time 0s
+type (2, 2, 2) relations 10 max support 23 time 0s
+type (1, 3, 2) relations 33 max support 28 time 0s
+type (2, 3, 2) relations 16 max support 73 time 0s
+type (1, 4, 2) relations 54 max support 103 time 0s
+type (2, 4, 2) relations 25 max support 233 time 0s
+type (0, 5, 2) relations 172 max support 87 time 0s
+type (1, 5, 2) relations 85 max support 344 time 1s
+type (2, 5, 2) relations 38 max support 725 time 1s
+type (0, 6, 2) relations 280 max support 324 time 1s
+type (1, 6, 2) relations 130 max support 1083 time 2s
+type (0, 7, 2) relations 440 max support 1059 time 5s
+type (1, 7, 2) relations 194 max support 3308 time 9s
+type (0, 8, 2) relations 672 max support 3280 time 25s
+type (0, 9, 2) relations 1002 max support 9935 time 122s
+type (2, 2, 3) relations 46 max support 53 time 1s
+type (2, 3, 3) relations 91 max support 270 time 1s
+type (1, 4, 3) relations 298 max support 299 time 1s
+type (2, 4, 3) relations 172 max support 1302 time 2s
+type (1, 5, 3) relations 555 max support 1822 time 7s
+type (2, 5, 3) relations 311 max support 5927 time 15s
+type (0, 6, 3) relations 1796 max support 1302 time 13s
+type (1, 6, 3) relations 996 max support 8986 time 55s
+type (2, 6, 3) relations 539 max support 25669 time 107s
+type (0, 7, 3) relations 3232 max support 7878 time 154s
+type (1, 7, 3) relations 1729 max support 40103 time 504s
+type (0, 8, 3) relations 5633 max support 37751 time 1492s
+SKIPPING type (1, 8, 3)
+generator count agrees with admcycles DR.all_strata: 1036115
+interior (2,7,4): relations 154 time 1638s
+DONE
