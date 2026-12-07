@@ -71,3 +71,7 @@ See `REVIEW.md` for the checks inside the final run, the tests on small cases, a
 ## Use of AI
 
 The computation was designed, implemented and run by the AI system Claude (Anthropic; model Claude Fable 5.2, used through Claude Code) under the supervision of Johannes Schmitt. Mathematics and code were reviewed by further AI models as described in `REVIEW.md`.
+
+## License
+
+The code in this repository is distributed under the terms of the GNU General Public License (GPL) published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version (the same terms as admcycles). See the file `LICENSE`.
