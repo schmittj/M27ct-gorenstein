@@ -1,7 +1,7 @@
 """Relations from fz.py: rank must be (#generators - dim R^r) and every relation must be
 orthogonal to all generators of complementary degree under the pairing of ctpair."""
 import sys, time
-sys.path.insert(0, '/path/to/admcycles'); sys.path.insert(0, '.')
+sys.path.insert(0, '.')
 from sage.all import matrix, GF, QQ
 from ctpair import *
 from fz import *

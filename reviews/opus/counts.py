@@ -1,7 +1,6 @@
 """generator counts vs admcycles DR.all_strata (compact type), cases beyond val_decorated;
 aut(nd) vs key_aut on undecorated trees."""
 import sys, time
-sys.path.insert(0, '/path/to/admcycles')
 sys.path.insert(0, '.')
 from admcycles.DR import MODULI_CT
 from admcycles.DR.graph import all_strata

@@ -7,4 +7,4 @@ while pgrep -u schmittj -f "code_final2/jobs/final_run.sh" > /dev/null; do sleep
 sleep 20
 exec code_final3/jobs/final_run.sh /userdata/schmittj/g27/code_final3 /userdata/schmittj/g27/final3 > final3_driver.log 2>&1
 
-Both arguments are absolute paths (this settles finding 1 of reviews/gpt62/round3/REPORT.md for this run).
+Both arguments are absolute paths (this settles finding 1 of reviews/gpt62/round3_REPORT.md for this run).

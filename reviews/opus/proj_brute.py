@@ -7,7 +7,6 @@ p_mu = sum_lam chi^lam(mu) s_lam): mult = rank(W e_lam) / dim(lam).  Compared wi
 rank(Projector.project(vectors)) and Projector.m vs multiplicity in the whole module.
 usage: sage -python proj_brute.py g n r [nrandom]"""
 import sys, time, random, itertools
-sys.path.insert(0, '/path/to/admcycles')
 sys.path.insert(0, '.')
 import numpy as np
 from sage.all import matrix, GF, Partitions, SymmetricFunctions, QQ, Partition

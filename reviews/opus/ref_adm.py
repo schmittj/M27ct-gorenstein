@@ -4,7 +4,6 @@ ctpair.flat_from_key).  mode 'all' = all pairs, else number of sampled rows (all
 each sampled row vs all b, i.e. full rows including zeros).
 Usage: sage -python ref_adm.py g n r [all|NROWS]"""
 import sys, time, random
-sys.path.insert(0, '/path/to/admcycles')
 sys.path.insert(0, '.')
 from sage.all import QQ
 from admcycles import StableGraph, lambdaclass

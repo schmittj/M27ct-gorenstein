@@ -11,7 +11,6 @@ import sys, time, random
 from math import factorial
 from fractions import Fraction
 from functools import lru_cache
-sys.path.insert(0, '/path/to/admcycles')
 sys.path.insert(0, '.')
 from sage.all import QQ
 from admcycles import StableGraph, lambdaclass, psiclass, kappaclass

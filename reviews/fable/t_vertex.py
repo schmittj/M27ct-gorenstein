@@ -87,8 +87,7 @@ for g in range(3):
                             z += 1
 print('nonzero at wrong degree:', z)
 if len(sys.argv) > 1:
-    sys.path.insert(0, '/path/to/admcycles')
-    from admcycles import lambdaclass, psiclass, kappaclass
+        from admcycles import lambdaclass, psiclass, kappaclass
     random.seed(5)
     allc = []
     for g in range(1, 4):

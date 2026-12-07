@@ -1,7 +1,7 @@
 """Validate ctpair against admcycles: generator counts (vs DR.all_strata, compact type) and
 sampled pairings <a,b> (vs product of decstrata times lambda_g, evaluated)."""
 import sys, time, random
-sys.path.insert(0, '/path/to/admcycles'); sys.path.insert(0, '.')
+sys.path.insert(0, '.')
 from sage.all import QQ
 from admcycles import StableGraph, lambdaclass
 from admcycles.admcycles import decstratum

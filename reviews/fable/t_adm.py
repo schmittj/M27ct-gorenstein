@@ -2,7 +2,7 @@
 biased towards special shapes (unmarked genus-1 tails, kappa decorations, psi at edges).
 Usage: t_adm.py g n r seed budget_seconds"""
 import sys, time, random
-sys.path.insert(0, '/path/to/admcycles'); sys.path.insert(0, '.')
+sys.path.insert(0, '.')
 from sage.all import QQ
 from admcycles import StableGraph, lambdaclass
 from admcycles.admcycles import decstratum

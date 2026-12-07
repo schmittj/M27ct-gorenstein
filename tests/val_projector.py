@@ -1,7 +1,7 @@
 """Per-lambda check on small cases: rank of projected relations + rank of pairing block = multiplicity,
 and sum over lambda reproduces the full relation rank.  Run with a memory limit."""
 import sys
-sys.path.insert(0, '/path/to/admcycles'); sys.path.insert(0, '.')
+sys.path.insert(0, '.')
 from sage.all import matrix, GF, Partitions
 import numpy as np
 from ctpair import *

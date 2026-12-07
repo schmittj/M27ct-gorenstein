@@ -1,6 +1,5 @@
 """vertex_integral(g, n, psis, kappas) vs admcycles: int lambda_g psi^psis kappa_kappas."""
 import sys, random, itertools
-sys.path.insert(0, '/path/to/admcycles')
 sys.path.insert(0, '.')
 from sage.all import QQ, Partitions
 from admcycles import lambdaclass, psiclass, kappaclass

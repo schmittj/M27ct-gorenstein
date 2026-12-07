@@ -3,7 +3,7 @@ lambda_2, evaluated).  Generators are built directly (random tree + random cappe
 the 10^6 generators are never enumerated.
 Usage (sage -python): t_adm27.py budget_seconds seed min_edges_a"""
 import sys, time, random
-sys.path.insert(0, '/path/to/admcycles'); sys.path.insert(0, '.')
+sys.path.insert(0, '.')
 from sage.all import QQ
 from admcycles import StableGraph, lambdaclass
 from admcycles.admcycles import decstratum

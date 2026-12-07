@@ -8,7 +8,6 @@
     basis) must land in the ctpair generator set.
 usage: sage -python fz_vs_adm.py g n r [g n r ...]"""
 import sys, time
-sys.path.insert(0, '/path/to/admcycles')
 sys.path.insert(0, '.')
 from sage.all import matrix, GF, Partitions, QQ
 from ctpair import generators, key, FT

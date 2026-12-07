@@ -25,7 +25,7 @@ In every irreducible separately, the relation rank equals the multiplicity minus
 
 \textbf{Why we believe it.}
 \begin{itemize}
-\item All arithmetic is exact over $\mathbb{Q}$ until the final ranks, which are taken modulo $p=65521$ and $p=65519$; modular ranks only give bounds in the direction needed. Each rank was computed with Sage and with a separately written elimination; all agree.
+\item Pairing entries and relation coefficients are computed exactly over $\mathbb{Q}$; the blocks are assembled and their ranks taken modulo $p=65521$ and $p=65519$, and modular ranks only give bounds in the direction needed. Each rank was computed with Sage and with a separately written elimination; all agree.
 \item The pairing program agrees with \texttt{admcycles} on all sampled entries in small cases, and reproduces the known dimensions of Table~1 for smaller $(g,n)$. A reviewer's independent implementation agrees on 801 entries of the actual $(2,7)$ matrix.
 \item On the production data: all $56{,}088{,}608$ nonzero stored entries pass a symmetry check that compares each entry with one computed along a different code path; every relation vector is orthogonal to every stored pairing row.
 \item The mathematics and all code were reviewed in two rounds by four independent AI reviewers (two Claude models, two GPT models). None found an error in the mathematics or in the code that computes the bounds; their findings on the robustness of the pipeline were implemented before the final run, and all four then confirmed the final commit and run record (Section~\ref{sec:review}).
@@ -35,7 +35,7 @@ In every irreducible separately, the relation rank equals the multiplicity minus
 
 \textbf{Cost.} About 8 minutes on a 72-core machine for the matrix entries of the lower bound; about ten hours for the whole pipeline with both bounds, two primes and all checks.
 
-\textbf{Suggested consequences for the paper.} Remove the exception $(g,n)\neq(2,7)$ in Theorem~2, replace ``$\le 52330$'' by $52330$ in Table~1, and replace the discussion of the open case in Sections~1.2 and~7 by a description of the computation below.
+\textbf{Suggested consequences for the paper (arXiv version 2).} Remove the exception $(g,n)\neq(2,7)$ in Theorem~2, replace ``$\le 52330$'' by $52330$ in Table~1, and replace the discussion of the open case in Sections~1.2 and~7 by a description of the computation below.
 
 \newpage
 \section{Setting and logic of the proof}
@@ -83,7 +83,7 @@ For the relations the same idea is used in dual form: for a relation vector $\rh
 
 For the upper bound we use the following relations. For each moduli space $M_{h,m}^{\mathrm{ct}}$ occurring as a vertex, the interior 3-spin relations of Pixton's formula with distinct markings are computed with \texttt{admcycles} (\texttt{FZ\_coeff} with \texttt{MODULI\_CT}) and converted from the pushforward $\kappa$ basis of the DR module to $\kappa$ monomials. These are then inserted at an undecorated vertex of a decorated stratum of lower degree, for all orbit representatives of such strata, with our own gluing code. The relations used are: $154$ interior relations on $\M$ itself (parameters up to $S_7$) and $46{,}363$ glued relations, involving 41 vertex types. One large vertex type (genus 1 with 8 half-edges, degree 3) was left out for memory reasons; this can only weaken the bound, which is sharp nevertheless.
 
-It is not rigorous to mix the two $\kappa$ conventions; here every vector is expressed in the monomial basis in which the pairing is computed, and the per-irreducible agreement below, as well as the orthogonality check, would detect a convention error.
+It is not rigorous to mix the two $\kappa$ conventions; here every vector is expressed in the monomial basis in which the pairing is computed, and the per-irreducible agreement below, as well as the orthogonality check, provide checks on the conversion.
 
 \section{Results}
 
@@ -136,7 +136,7 @@ In particular the $S_7$-invariant part has dimension $292$.
 \textbf{Checks inside the final run} (all are hard failures if violated).
 \begin{itemize}
 \item For both primes the 15 Specht modules satisfy the Coxeter relations, have $\operatorname{End}=\mathbb{F}_p$ and no homomorphisms between different ones.
-\item Every stored entry satisfies $G(x_i,\sigma x_j)=G(x_j,\sigma^{-1}x_i)$; since a row is computed from the side of its first argument, the two sides are computed along different code paths. Every row is invariant under the stabiliser of its representative. ($56{,}088{,}608$ entries, no mismatch.)
+\item Every stored entry satisfies $G(x_i,\sigma x_j)=G(x_j,\sigma^{-1}x_i)$; since a row is computed from the side of its first argument, the two sides are computed from different inputs (a consistency check of one algorithm). Every row is invariant under the stabiliser of its representative. ($56{,}088{,}608$ entries, no mismatch.)
 \item Every block rank, for the pairing and for the relations, is computed by Sage and by a separate plain elimination; the multiplicities add up to $1{,}036{,}115$.
 \item Every relation vector is orthogonal to every stored pairing row at both primes (corroboration, not part of the proof).
 \item The run records hashes of all code and of the \texttt{admcycles} commit, starts from an empty directory, and only reports completion if both bounds equal $52330$ at both primes.
@@ -158,6 +158,6 @@ In particular the $S_7$-invariant part has dimension $292$.
 
 \section{Reproducibility}
 
-The code, tests, the mathematical write-up \texttt{MATH.md}, all reviewer reports and the logs and manifest of the final run are in a git repository (final commit \texttt{9c3c2c4}); the data of the final run are on \texttt{ada-25} in the directory \texttt{/userdata/schmittj/g27/final3}. A single script \texttt{jobs/final\_run.sh} reproduces everything from the enumeration of generators to the two bounds. An explicit certificate without representation theory (a square matrix of size $52330$ on chosen generators) has not been produced; it is feasible with the same program if desired.
+The code, tests, the mathematical write-up \texttt{MATH.md}, the written reviewer reports and the logs and manifest of the final run are in a git repository (final commit \texttt{9c3c2c4}); the manifest and logs of the final run are in \texttt{results/final3}. A single script \texttt{jobs/final\_run.sh} reproduces everything from the enumeration of generators to the two bounds. An explicit certificate without representation theory (a square matrix of size $52330$ on chosen generators) has not been produced; it is feasible with the same program if desired.
 
 \end{document}
